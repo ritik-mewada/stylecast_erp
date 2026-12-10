@@ -56,5 +56,5 @@ Detailed plan: [docs/plans/2026-10-15-frontend-dashboard.md](docs/plans/2026-10-
 - [x] Rename `TrafficMatric.ts` → `TrafficMetric.ts`
 - [x] ESLint config + `npm run lint` in CI (backend; the frontend uses oxlint)
 - [x] Backend README: setup, demo credentials, roles, design decisions (multi-tenancy, locking, state machine)
-- [ ] Root README: live link, screenshots, architecture diagram
+- [x] Root README: live link, screenshots, architecture diagram
 - [ ] Mark the project "Complete" on the portfolio and pin the repo on GitHub

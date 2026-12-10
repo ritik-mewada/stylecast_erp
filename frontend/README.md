@@ -18,7 +18,7 @@ npm run build
 
 The app runs in one of two modes, chosen at build time:
 
-- **Real API** when `VITE_API_URL` is set: `cp .env.example .env.local` points it at the backend on `http://localhost:8080` (start that first, see [backend/README.md](../backend/README.md)). Sign in with an account from the backend's seed.
+- **Real API** when `VITE_API_URL` is set: `cp .env.example .env.local` points it at the backend on `http://localhost:3000` (start that first, see [backend/README.md](../backend/README.md)). Sign in with an account from the backend's seed.
 - **Demo** when it isn't: everything runs on an in-memory mock with demo-account buttons on the login page and any password accepted. The GitHub Pages build uses this until the API is deployed.
 
 How `src/api/` is laid out:
